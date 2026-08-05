@@ -1,0 +1,21 @@
+
+public class throwsexample2{
+    static void choosefile() throws ArithmeticException{
+        throw new ArithmeticException("not found");
+    }
+    public static void main(String[]args){
+        int a=20;
+        float b=0.0f;
+        
+        try{
+float c=a/b;
+        }
+        catch(ArithmeticException e){
+System.out.println("not divisible");
+choosefile();
+        }
+        finally{
+            System.out.println("program exit");
+        }
+    }
+}
